@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>StipendLens — Know what your internship is really worth</title>
+<script>
+  tailwind = { config: {
+    theme: { extend: {
+      colors: {
+        primary: '#1769D2',
+        navy: '#102A43',
+        lightblue: '#F0F6FF',
+        success: '#16A085',
+        ink: '#334155'
+      },
+      fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] },
+      borderRadius: { '2xl': '1.25rem' }
+    } }
+  } };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }
+  .card { box-shadow: 0 1px 3px rgba(16,42,67,0.08), 0 1px 2px rgba(16,42,67,0.06); }
+  .card-hover:hover { box-shadow: 0 8px 24px rgba(16,42,67,0.10); transform: translateY(-2px); }
+  .transition-all-200 { transition: all .2s ease; }
+  .navlink.active-link { color: #1769D2; font-weight: 600; }
+  input[type=range] { accent-color: #1769D2; }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 8px; }
+  .fade-in { animation: fadeIn .35s ease; }
+  @keyframes fadeIn { from { opacity:0; transform: translateY(6px);} to {opacity:1; transform:none;} }
+</style>
+
+<link href="https://googleapis.com" rel="stylesheet">
+<script>
+  window.tailwind = window.tailwind || {};
+  window.tailwind.config = { darkMode: "class", theme: { extend: { fontFamily: { sans: ["Plus Jakarta Sans", "sans-serif"], mono: ["JetBrains Mono", "monospace"] }, colors: { primary: "#2563EB", navy: "#0B1120" } } } };
+  if (localStorage.getItem("theme") !== "light") document.documentElement.classList.add("dark");
+</script>
+<style>
+  body { font-family: "Plus Jakarta Sans", sans-serif; transition: background-color 0.3s ease, color 0.3s ease; }
+  .font-num { font-variant-numeric: tabular-nums; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  .animate-fade-up { animation: fadeUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  .fintech-glow { background: radial-gradient(circle at 50% 0%, rgba(37,99,235,0.16), transparent 60%); }
+  html.dark body { background-color: #060B19 !important; color: #F8FAFC !important; }
+  html.dark .bg-white, html.dark .bg-white\/90 { background-color: rgba(15, 23, 42, 0.78) !important; backdrop-filter: blur(16px); }
+  html.dark .bg-slate-50, html.dark .bg-slate-50\/70, html.dark .bg-slate-50\/50 { background-color: #060B19 !important; }
+  html.dark .bg-slate-100 { background-color: rgba(30, 41, 59, 0.7) !important; }
+  html.dark .bg-blue-50, html.dark .bg-blue-50\/40, html.dark .bg-blue-50\/60, html.dark .bg-blue-50\/70, html.dark .bg-blue-50\/80 { background-color: rgba(37, 99, 235, 0.16) !important; }
+  html.dark .from-blue-50\/70 { --tw-gradient-from: #0B132B !important; }
+  html.dark .via-white, html.dark .to-slate-50\/50 { --tw-gradient-via: #060B19 !important; --tw-gradient-to: #060B19 !important; }
+  html.dark .text-navy, html.dark .text-slate-800, html.dark .text-slate-700 { color: #F8FAFC !important; }
+  html.dark .text-slate-600, html.dark .text-slate-500 { color: #94A3B8 !important; }
+  html.dark .border-slate-200, html.dark .border-slate-200\/80, html.dark .border-slate-200\/90, html.dark .border-slate-100 { border-color: rgba(148, 163, 184, 0.14) !important; }
+  html.dark input, html.dark select { background-color: rgba(15, 23, 42, 0.9) !important; color: #F8FAFC !important; border-color: rgba(148, 163, 184, 0.22) !important; }
+  html.dark footer { background-color: #050914 !important; border-color: rgba(148, 163, 184, 0.12) !important; }
+</style>
+</head>
+<body class="bg-white text-ink">
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
